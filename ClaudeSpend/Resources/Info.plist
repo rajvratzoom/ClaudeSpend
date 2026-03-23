@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- No Dock icon — pure menu bar app -->
+    <key>LSUIElement</key>
+    <true/>
+    <!-- Basic app info -->
+    <key>CFBundleName</key>
+    <string>ClaudeSpend</string>
+    <key>CFBundleDisplayName</key>
+    <string>ClaudeSpend</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.claudespend.app</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleExecutable</key>
+    <string>ClaudeSpend</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <!-- macOS 14 minimum -->
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <!-- Network access for Anthropic API -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <false/>
+    </dict>
+    <!-- User Notifications permission description -->
+    <key>NSUserNotificationUsageDescription</key>
+    <string>ClaudeSpend sends alerts when your API spend exceeds the configured daily threshold.</string>
+</dict>
+</plist>
